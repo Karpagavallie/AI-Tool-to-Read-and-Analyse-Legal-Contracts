@@ -1,0 +1,28 @@
+VENDOR SERVICE AGREEMENT
+
+This Vendor Service Agreement ("Agreement") is entered into between Acme Corp
+("Client") and BrightTech Solutions ("Vendor").
+
+1. Payment Terms
+Client agrees to pay Vendor within thirty (30) days of receipt of a valid invoice
+("Net 30"). Payments shall be made via bank transfer in USD.
+
+2. Confidentiality
+Both parties agree to keep all proprietary information shared under this Agreement
+confidential and shall not disclose such information to third parties without prior
+written consent.
+
+3. Service Level Agreement (SLA)
+Vendor agrees to respond to all support requests within twenty-four (24) hours of
+submission.
+
+4. Auto-Renewal Terms
+This Agreement shall automatically renew for successive one (1) year terms unless
+either party provides written notice of non-renewal at least sixty (60) days prior
+to the end of the then-current term.
+
+5. Governing Law
+This Agreement shall be governed by the laws of the State of Delaware.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date
+first written above.
