@@ -5,6 +5,8 @@
 **Status:** ✅ Complete and functional
 
 ---
+## Deployment link 
+  https://ai-tool-to-read-and-analyse-legal-contracts-mkeahgukafvxnkivni.streamlit.app/
 
 ## 📌 Project Overview
 
